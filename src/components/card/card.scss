@@ -1,0 +1,87 @@
+.card{
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    background-color: black;
+    width: 310px;
+    padding: 10px;
+}
+.card__title{
+    color: white;
+    text-align: center;
+}
+.card__input{
+    width: 200px;
+    height: 20px;
+    border: 3px solid purple;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: black;
+    outline: none;
+    color: white;
+}
+.card__input::placeholder{
+    color: white;
+}
+.card__btn{
+    height: 40px;
+    width: 70px;
+    margin: 0px 0px 0px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: purple;
+    color: white;
+    cursor: pointer;
+}
+.card__btn:hover{
+    opacity: 0.8;
+}
+.tasks{
+    display: flex;
+    flex-direction: row;
+    margin: 10px 0px 0px 0px;
+    padding: 0px 10px 0px 10px;
+    background-color: rgb(129, 129, 231);
+    border: 3px solid white;
+    border-radius: 5px;
+}
+.tasks:nth-child(4n + 1){
+    background-color: #9370DB;
+}
+.tasks:nth-child(4n + 2){
+    background-color: #FFC0CB;
+}
+.tasks:nth-child(4n + 3){
+    background-color: #87CEFA;
+}
+.tasks:nth-child(4n + 4){
+    background-color: #FFA500;
+}
+.tasks:nth-child(4n + 5){
+    background-color: #9370DB;
+}
+.tasks__task{
+    color: white;
+    overflow-wrap: break-word;
+    cursor: pointer;
+    width: 250px;
+}
+.done{
+    width: 250PX;
+    text-decoration: line-through;
+    color: purple;
+    color: white;
+    overflow-wrap: break-word;
+    cursor: pointer;
+    overflow-wrap: break-word;
+}
+.tasks__icon{
+    position: relative;
+    margin-top: 18px;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+.tasks__box{
+    display: flex;
+}
